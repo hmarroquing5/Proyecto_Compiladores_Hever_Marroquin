@@ -1,0 +1,18 @@
+# --- CARPETAS DE COMPILACIÓN Y BINARIOS ---
+# Ignora la carpeta donde se genera el bytecode (.class)
+bin/
+
+# Ignoramos la carpeta 'out' que genera automáticamente el IDE/Extensión
+out/
+
+# --- ARCHIVOS TEMPORALES DE ANTLR ---
+# Ignora los archivos de pre-procesamiento que genera la extensión de VS Code dentro de grammar
+grammar/.antlr/
+
+# --- CONFIGURACIONES DEL EDITOR ---
+# Opcional: Ignora las tareas locales de VS Code si no deseas compartirlas
+.vscode/
+
+# --- ARCHIVOS DE SALIDA RESULTANTES ---
+# Si deseas que las pruebas locales de cada quien generen su propio archivo:
+output.txt
